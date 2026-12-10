@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio Plan — Software Engineering</title>
+  </head>
+  <body>
+    <main>
+      <p><a href="index.html">Back to career research</a></p>
+      <h1>Portfolio Plan</h1>
+      <p>
+        This plan uses the two Amazon SDE internship postings and the project
+        evidence linked from the
+        <a href="index.html">career research record</a>. It is a design and
+        testing plan, not a claim that I meet every job qualification.
+      </p>
+
+      <section aria-labelledby="direction">
+        <h2 id="direction">Target, reader, and goal</h2>
+        <ul>
+          <li>
+            <strong>Target role:</strong> Software Development Engineer intern.
+            Game development is an interest and a possible specialization in
+            the U.S. posting, not a guaranteed team placement.
+          </li>
+          <li>
+            <strong>Reader:</strong> An internship recruiter or engineering
+            manager scanning the site on a phone or desktop.
+          </li>
+          <li>
+            <strong>Goal:</strong> Make my relevant project work, individual
+            contributions, and source links easy to find and verify, then make
+            it simple to open my résumé or contact profile.
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="layouts">
+        <h2 id="layouts">Layout comparison and chosen look</h2>
+        <ul>
+          <li>
+            <strong>Project-first:</strong> Lead with a short role-focused
+            introduction and project case studies. This puts evidence near the
+            top and suits an early-career portfolio; the risk is that readers
+            may miss résumé and profile links if those are buried.
+          </li>
+          <li>
+            <strong>Résumé-first:</strong> Lead with résumé summary, education,
+            and skills, followed by projects. This makes qualifications quick
+            to scan; the risk is that a list of skills can appear unsupported
+            before readers see project evidence.
+          </li>
+        </ul>
+        <p>
+          I will use a <strong>project-first layout</strong> with a compact
+          introduction and visible résumé, GitHub, and LinkedIn links. The
+          look will be clean, high-contrast, and technically focused, with
+          readable type, consistent project cards, clear contribution labels,
+          and direct demo and source links. This should feel credible and
+          approachable without suggesting experience the projects do not show.
+        </p>
+      </section>
+
+      <section aria-labelledby="tools">
+        <h2 id="tools">Tools and React concept</h2>
+        <ul>
+          <li>
+            <strong>Paper or Figma:</strong> Paper is quick for rough layout
+            comparisons; Figma makes shareable, precise mockups. Both help
+            compare before building, but neither proves the live page works.
+          </li>
+          <li>
+            <strong>Static HTML, CSS, and JavaScript with GitHub Pages:</strong>
+            A good fit for a mostly informational portfolio, with fewer
+            dependencies and familiar web tools.
+          </li>
+          <li>
+            <strong>React:</strong> Reusable components can keep repeated
+            project cards consistent, and state can support changing interface
+            details. It adds setup and build complexity that a simple portfolio
+            may not need. I will plan static HTML/CSS/JavaScript first and
+            consider React only if the site needs reusable interactive
+            features.
+          </li>
+        </ul>
+        <p>
+          One idea to explain from the assigned documentary is a component: the
+          T-shirt and group-project stories can share a reusable project-card
+          structure while showing different work. State is information that
+          changes. In my existing MASSIV site, the selected shirt size changes
+          the demo-bag interaction. I will confirm this example after watching
+          the documentary.
+        </p>
+      </section>
+
+      <section aria-labelledby="stories">
+        <h2 id="stories">User stories and checks</h2>
+        <ol>
+          <li>
+            <strong>As an internship recruiter,</strong> I want to identify my
+            target role and open my résumé and profiles quickly, so I can
+            understand the purpose of the portfolio.
+            <br />
+            <strong>Check:</strong> The role and one-sentence goal are near the
+            top; résumé, GitHub, and LinkedIn links have clear labels and open
+            the intended destinations.
+          </li>
+          <li>
+            <strong>As a reviewer,</strong> I want to understand the MASSIV
+            T-shirt interaction and inspect its demo and code, so I can see
+            what the project actually demonstrates.
+            <br />
+            <strong>Check:</strong> The story states my contribution, describes
+            the size selector and demo bag, identifies that there is no real
+            checkout, and links to the live site and source repository.
+          </li>
+          <li>
+            <strong>As an internship reviewer,</strong> I want to understand my
+            individual contribution to the group project and open its code on a
+            phone, so I can assess both my work and the evidence.
+            <br />
+            <strong>Check:</strong> The story distinguishes my Version B work
+            from team work, links to the group repository and live demo, and
+            lets a tester reach the code from a 375-pixel-wide screen without
+            horizontal scrolling.
+          </li>
+          <li>
+            <strong>As a reader,</strong> I want to find the project and profile
+            repositories, so I can verify the work beyond the summary.
+            <br />
+            <strong>Check:</strong> The T-shirt, group, and portfolio
+            repositories are separately labeled; each link opens the correct
+            public repository.
+          </li>
+        </ol>
+      </section>
+
+      <section aria-labelledby="content">
+        <h2 id="content">Planned portfolio content and links</h2>
+        <ul>
+          <li>
+            <strong>MASSIV T-shirt story:</strong> Explain the simple
+            product-page goal, size selection, demo bag, implementation,
+            checks, and limitation that it has no real checkout or backend.
+            Link the <a href="https://decearingapple.github.io/is117-brand-studio-project/">live site</a>
+            and <a href="https://github.com/DecearingApple/is117-brand-studio-project">source repository</a>.
+          </li>
+          <li>
+            <strong>Group meal-prep story:</strong> Explain the five-meal task,
+            distinguish my Version B filter-first contribution from team work,
+            and summarize checks without presenting the demo as a real ordering
+            service. Link the
+            <a href="https://nsmadda11-alt.github.io/group-business---meal-prep/">live project</a>,
+            <a href="https://nsmadda11-alt.github.io/group-business---meal-prep/version-a.html">Version A</a>,
+            <a href="https://nsmadda11-alt.github.io/group-business---meal-prep/version-b.html">Version B</a>,
+            and <a href="https://github.com/nsmadda11-alt/group-business---meal-prep">group repository</a>.
+          </li>
+          <li>
+            <strong>Résumé:</strong> Prepare a concise, accessible résumé with
+            accurate education, skills, project contributions, and links.
+            Add its download link after the document is ready; do not invent
+            credentials or experience.
+          </li>
+          <li>
+            <strong>Profiles and portfolio repository:</strong>
+            <a href="https://github.com/DecearingApple">GitHub</a>,
+            <a href="https://www.linkedin.com/in/sebastian-hernandez-737510440/">LinkedIn</a>,
+            and this <a href="https://github.com/DecearingApple/is117-portfolio-research">portfolio research repository</a>.
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="checks">
+        <h2 id="checks">Keyboard, phone, privacy, and measurement plan</h2>
+        <ul>
+          <li>
+            <strong>Keyboard:</strong> Tab through navigation and all links;
+            confirm a visible focus indicator, logical order, and activation
+            with Enter, with no keyboard trap.
+          </li>
+          <li>
+            <strong>Phone:</strong> Check at 375 and 390 CSS pixels; confirm
+            there is no horizontal overflow, text is readable, and project
+            links are visible and easy to tap.
+          </li>
+          <li>
+            <strong>Privacy:</strong> Keep the full career reflection and
+            personal eligibility details in Canvas. Publish no private contact
+            data, credentials, or visitor-submitted data; do not add analytics
+            that collect personal information.
+          </li>
+          <li>
+            <strong>One measure:</strong> Time how long a first-time reader
+            takes to find the group-project contribution and open its
+            repository on a phone. Use a phone, a stopwatch, and a short task
+            checklist. This is a proposed measure, not a result.
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="ai">
+        <h2 id="ai">AI review and decision sequence</h2>
+        <p>
+          I will use AI to consider one planning decision at a time: target
+          role and reader, layout, tools, then stories and checks. I will read
+          and revise suggestions before requesting code. I will verify job
+          claims against the original postings, project claims against their
+          repositories and demos, and profile links against my real accounts.
+          I will accept, revise, investigate, or decline suggestions rather
+          than treating them as facts.
+        </p>
+      </section>
+
+      <section aria-labelledby="peer-feedback">
+        <h2 id="peer-feedback">Peer feedback and next revision</h2>
+        <p>
+          <strong>Status: pending.</strong> I still need to ask a classmate to
+          explain User Story 3 in their own words and describe how they would
+          test it. I will record their feedback here and revise the story or
+          its check based on what they say; I will not claim feedback that has
+          not happened.
+        </p>
+        <p>
+          Related peer-review issues from the research round:
+          <a href="https://github.com/nsmadda11-alt/White-T-Shirt/issues/2">T-shirt project #2</a>,
+          <a href="https://github.com/nsmadda11-alt/White-T-Shirt/issues/3">#3</a>,
+          <a href="https://github.com/nsmadda11-alt/White-T-Shirt/issues/4">#4</a>,
+          and <a href="https://github.com/nsmadda11-alt/portfolio/issues">portfolio project issues #1–#3</a>.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

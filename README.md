@@ -4,6 +4,7 @@ This public site records employer-research findings for software-engineering
 career exploration.
 
 - [Public research site](index.html)
+- [Portfolio plan](plan.html)
 - [Weekly Meal-Prep project article](weekly-meal-prep.html)
 - Source: [Amazon U.S. internship](https://www.amazon.jobs/en/jobs/10552937/software-development-engineer-intern-summer-2027-usa)
 - Source: [Amazon Tokyo internship](https://amazon.jobs/en/jobs/10503558/class-of-2028-2029-internship-software-development-engineers-amazon-international-stores)
