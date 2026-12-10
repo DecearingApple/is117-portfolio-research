@@ -1,21 +1,22 @@
-# Career Portfolio Research
+# Sebastian Hernandez — Portfolio
 
-This public site records employer-research findings for software-engineering
-career exploration.
+The published site combines the portfolio with its research and planning
+record. The full two-role-card career submission and reflection stay private
+in Canvas.
 
-- [Public research site](index.html)
-- [Portfolio plan](plan.html)
-- [Weekly Meal-Prep project article](weekly-meal-prep.html)
-- Source: [Amazon U.S. internship](https://www.amazon.jobs/en/jobs/10552937/software-development-engineer-intern-summer-2027-usa)
-- Source: [Amazon Tokyo internship](https://amazon.jobs/en/jobs/10503558/class-of-2028-2029-internship-software-development-engineers-amazon-international-stores)
-- [MASSIV T-shirt project](https://github.com/DecearingApple/is117-brand-studio-project)
+- [Published portfolio](https://decearingapple.github.io/is117-portfolio-research/)
+- [Résumé-first layout comparison](https://decearingapple.github.io/is117-portfolio-research/resume-first.html)
+- [Career research notes](https://decearingapple.github.io/is117-portfolio-research/career-research.html)
+- [Portfolio plan and peer feedback](https://decearingapple.github.io/is117-portfolio-research/plan.html)
+- [Group project process notes](https://decearingapple.github.io/is117-portfolio-research/weekly-meal-prep.html)
+- [Portfolio source repository](https://github.com/DecearingApple/is117-portfolio-research)
 
-Personal eligibility details and the full private reflection belong in Canvas,
-not this public repository.
+## Local development
 
-## Peer review
+```sh
+npm ci
+npm run dev
+npm run build
+```
 
-- Partner project: [nsmadda11-alt/White-T-Shirt](https://github.com/nsmadda11-alt/White-T-Shirt)
-- Product consistency: [Issue #4](https://github.com/nsmadda11-alt/White-T-Shirt/issues/4)
-- Brand markup: [Issue #3](https://github.com/nsmadda11-alt/White-T-Shirt/issues/3)
-- Published URL: [Issue #2](https://github.com/nsmadda11-alt/White-T-Shirt/issues/2)
+GitHub Pages deploys the Vite build from `dist/` after a push to `main`.

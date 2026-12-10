@@ -4,15 +4,24 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Portfolio Plan — Software Engineering</title>
+    <link rel="stylesheet" href="./src/styles.css" />
   </head>
-  <body>
+  <body class="process-page">
+    <header class="process-header">
+      <a class="wordmark" href="index.html">Sebastian Hernandez</a>
+      <nav aria-label="Process navigation">
+        <a href="index.html">Portfolio</a>
+        <a href="plan.html" aria-current="page">Plan</a>
+        <a href="career-research.html">Research notes</a>
+      </nav>
+    </header>
     <main>
-      <p><a href="index.html">Back to career research</a></p>
+      <p><a href="index.html">Back to portfolio</a></p>
       <h1>Portfolio Plan</h1>
       <p>
         This plan uses the two Amazon SDE internship postings and the project
         evidence linked from the
-        <a href="index.html">career research record</a>. It is a design and
+        <a href="career-research.html">career research record</a>. It is a design and
         testing plan, not a claim that I meet every job qualification.
       </p>
 
@@ -61,6 +70,24 @@
           phone and computer screen sizes. This should feel credible and
           approachable without suggesting experience the projects do not show.
         </p>
+        <p>
+          Both layout versions use the same projects, profile links, and
+          process notes; only the order changes. Compare the
+          <a href="index.html">project-first version</a> with the
+          <a href="resume-first.html">résumé-first version</a>.
+        </p>
+      </section>
+
+      <section aria-labelledby="brand-brief">
+        <h2 id="brand-brief">Brand brief</h2>
+        <p>
+          <strong>Archetype: Creator.</strong> The portfolio should make
+          original work and the decisions behind it easy to inspect. Its tone
+          is curious, direct, and evidence-led. A restrained ink-and-paper
+          palette with a cobalt accent, readable sans-serif type, project
+          screenshots, and a project-first layout supports a credible,
+          approachable impression without overstating experience.
+        </p>
       </section>
 
       <section aria-labelledby="tools">
@@ -89,13 +116,18 @@
           </li>
         </ul>
         <p>
-          The assigned documentary is a historical overview of React. For the
-          connection to my own site, I will explain the course concepts
-          separately: if I used React, each project card could be a reusable
-          component; in my existing MASSIV site, the selected shirt size is
-          changeable state that affects the demo-bag interaction. These
-          examples apply the concepts without presenting the documentary as
-          a hands-on tutorial.
+          One idea I took from the
+          <a href="https://www.youtube.com/watch?v=8pDqJVdNa44">React documentary</a>
+          is that React's component model has a history: it was designed to
+          organize interfaces as reusable pieces. An early
+          <a href="https://legacy.reactjs.org/blog/2013/06/05/why-react.html">React post by Pete Hunt</a>
+          describes composing user interfaces from reusable components and
+          updating them as data changes. This portfolio uses one
+          <code>ProjectCard</code> component for both project stories, keeping
+          their structure consistent while showing different project details.
+          In my MASSIV demo, the selected shirt size is state: changing it
+          changes which size is added to the demo bag. The documentary gives
+          historical context; these examples show how I apply the ideas.
         </p>
       </section>
 
@@ -167,14 +199,15 @@
           <li>
             <strong>Résumé:</strong> Prepare a concise, accessible résumé with
             accurate education, skills, project contributions, and links.
-            Add its download link after the document is ready; do not invent
+            It is not published yet; add its readable document and link only
+            after the user-provided résumé is checked. Do not invent
             credentials or experience.
           </li>
           <li>
             <strong>Profiles and portfolio repository:</strong>
             <a href="https://github.com/DecearingApple">GitHub</a>,
             <a href="https://www.linkedin.com/in/sebastian-hernandez-737510440/">LinkedIn</a>,
-            and this <a href="https://github.com/DecearingApple/is117-portfolio-research">portfolio research repository</a>.
+            and the <a href="https://github.com/DecearingApple/is117-portfolio-research">portfolio source repository</a>.
           </li>
         </ul>
       </section>
@@ -239,6 +272,11 @@
           Version B work, open the live demo, and reach the source repository
           from that story at 375 CSS pixels. I will record completion and time
           rather than judging success by appearance alone.
+        </p>
+        <p>
+          This feedback changed the plan, not a completed walkthrough of the
+          built portfolio. A peer walkthrough and retest of the finished site
+          are still pending and will be recorded here after they happen.
         </p>
         <p>
           Related peer-review issues from the research round:
