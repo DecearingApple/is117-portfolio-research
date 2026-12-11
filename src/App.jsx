@@ -210,9 +210,9 @@ export default function App({ layout = "project-first" }) {
               </p>
               <p>
                 I use a restrained ink-and-paper palette, a cobalt accent,
-                readable sans-serif type, and project images. The layout puts
-                project evidence first while keeping profile and process links
-                easy to find on phone and desktop.
+                readable sans-serif type, and project images. Both layouts keep
+                project evidence, profiles, and process links available on
+                phone and desktop.
               </p>
               <a className="text-link" href="plan.html">Read the portfolio plan</a>
             </div>
