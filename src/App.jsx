@@ -38,7 +38,7 @@ const projects = [
     contribution:
       "I planned and implemented Version B's filter-first interaction, including multi-select dietary and macro filters, the ingredient dialog, and the five-meal progress and pricing summary. The site is shared team work.",
     decision:
-      "Version A asks shoppers to choose a five-meal plan and dietary lane before selecting qualifying meals. Version B starts with the menu: shoppers combine filters, inspect ingredients, and choose five meals. I contributed to B, not the whole team project; neither version has been shown to perform better in a controlled comparison.",
+      "Version A asks shoppers to choose a five-meal plan and dietary lane before selecting qualifying meals. Version B starts with the menu: shoppers combine filters, inspect ingredients, and choose five meals. I built B, not the whole team project. The team chose A for the final demonstration because its guided flow felt clearer; this is a design judgment, not a controlled comparison.",
     ai:
       "AI helped structure research and compare the approaches. I checked cited observations against original sources and treated persona details, nutrition, prices, discounts, and cutoff values as hypotheses or demo data. Suggestions were reviewed with my teammate.",
     checks: [
@@ -50,6 +50,7 @@ const projects = [
     alternative: "https://nsmadda11-alt.github.io/group-business---meal-prep/version-a.html",
     version: "https://nsmadda11-alt.github.io/group-business---meal-prep/version-b.html",
     source: "https://github.com/nsmadda11-alt/group-business---meal-prep",
+    decisionSource: "https://github.com/nsmadda11-alt/group-business---meal-prep/blob/main/IMPROVE.md",
     notes: "weekly-meal-prep.html",
     pending:
       "The team may continue changing the project. An outside-peer walkthrough and same-task A/B comparison remain pending.",
@@ -95,6 +96,7 @@ function ProjectCard({ project }) {
           {project.alternative && <a href={project.alternative}>Version A</a>}
           {project.version && <a href={project.version}>{project.versionLabel || "My Version B"}</a>}
           <a href={project.source}>GitHub source</a>
+          {project.decisionSource && <a href={project.decisionSource}>Team version choice</a>}
           {project.notes && <a href={project.notes}>Project process notes</a>}
         </div>
       </div>
@@ -234,10 +236,10 @@ export default function App({ layout = "project-first" }) {
                 between the meal-prep versions.
               </p>
               <p>
-                I clarified both stories and chose the résumé-first version.
-                The classmate found the projects and résumé and opened GitHub,
-                but could not view the full LinkedIn profile. A retest of the
-                revised explanations and remaining links is still needed.
+                I clarified both stories and chose the résumé-first portfolio.
+                In a retest, the classmate said the explanations were clearer
+                and checked the meal-prep code. They still could not view the
+                full LinkedIn profile, so that link needs further checking.
               </p>
               <div className="process-links">
                 <a className="text-link" href="build.html">Build A/B and checks</a>
