@@ -36,9 +36,9 @@ const projects = [
     audience:
       "Someone planning meals for the week who wants to narrow choices and understand a five-meal plan.",
     contribution:
-      "I planned and implemented Version B's filter-first interaction, including multi-select dietary and macro filters, the ingredient dialog, and the five-meal progress and pricing summary. The site is shared team work.",
+      "I personally developed Version B's filter-first interaction, including dietary and macro filters, the ingredient dialog, and the five-meal progress and pricing summary. Our group chose Version A for the final demonstration; the overall site is shared team work.",
     decision:
-      "Version A asks shoppers to choose a five-meal plan and dietary lane before selecting qualifying meals. Version B starts with the menu: shoppers combine filters, inspect ingredients, and choose five meals. I built B, not the whole team project. The team chose A for the final demonstration because its guided flow felt clearer; this is a design judgment, not a controlled comparison.",
+      "Version A asks shoppers to choose a five-meal plan and dietary lane before selecting qualifying meals. Version B starts with the menu: shoppers combine filters, inspect ingredients, and choose five meals. The team chose A because its guided flow felt clearer; this is a design judgment, not a controlled comparison.",
     ai:
       "AI helped structure research and compare the approaches. I checked cited observations against original sources and treated persona details, nutrition, prices, discounts, and cutoff values as hypotheses or demo data. Suggestions were reviewed with my teammate.",
     checks: [
@@ -238,8 +238,9 @@ export default function App({ layout = "project-first" }) {
               <p>
                 I clarified both stories and chose the résumé-first portfolio.
                 In a retest, the classmate said the explanations were clearer
-                and checked the meal-prep code. They still could not view the
-                full LinkedIn profile, so that link needs further checking.
+                and checked the meal-prep code. In a later follow-up, they
+                reported viewing my LinkedIn profile and suggested adding
+                projects and experience as I gain them.
               </p>
               <div className="process-links">
                 <a className="text-link" href="build.html">Build A/B and checks</a>
