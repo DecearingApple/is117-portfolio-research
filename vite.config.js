@@ -14,6 +14,7 @@ export default defineConfig({
         research: resolve(root, "career-research.html"),
         plan: resolve(root, "plan.html"),
         build: resolve(root, "build.html"),
+        improve: resolve(root, "improve.html"),
         resume: resolve(root, "resume.html"),
         mealPrepArticle: resolve(root, "weekly-meal-prep.html"),
       },

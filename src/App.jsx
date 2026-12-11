@@ -12,20 +12,20 @@ const projects = [
     contribution:
       "I chose the outdoor-summer audience and brand direction, requested the retail-inspired look, and decided how the size and price information should be presented. The main site is a classroom demo with no checkout or backend.",
     decision:
-      "I compared an outdoor-story-first presentation with a product-details-first version. The separate preview tests clearer price and size information while keeping the MASSIV colors; the final version is not yet selected.",
+      "I compared an outdoor-story-first presentation with a product-details-first version. I chose the price-and-size-first Version B as the launch direction; it remains a separate preview while the main site is unchanged.",
     ai:
       "AI implemented the product-page markup and styling, size selector and demo bag, and the separate preview's fictional checkout, local storage, and browser tests. I chose the direction and reviewed the suggestions; retailer observations are distinguished from fictional product details.",
     checks: [
       "Choosing a size adds the selected size to the demo bag.",
       "Submitting without a size shows an accessible validation message.",
-      "The separate preview offers fake checkout and browser-local order history; peer testing remains pending.",
+      "The separate preview offers fake checkout and browser-local order history. A classmate compared the layouts but did not confirm checkout persistence.",
     ],
     demo: "https://decearingapple.github.io/is117-brand-studio-project/",
-    version: "https://decearingapple.github.io/is117-brand-studio-project/store-001-review/?version=summer",
-    versionLabel: "Store preview",
+    version: "https://decearingapple.github.io/is117-brand-studio-project/store-001-review/index.html?version=everyday&rev=20261211",
+    versionLabel: "Version B preview",
     source: "https://github.com/DecearingApple/is117-brand-studio-project",
     pending:
-      "The preview checkout is fictional, and the final A/B choice and peer retest are pending.",
+      "Version B is the chosen preview, not the published main storefront. Checkout is fictional; a classmate has not confirmed order persistence.",
   },
   {
     number: "02",
@@ -244,6 +244,7 @@ export default function App({ layout = "project-first" }) {
               </p>
               <div className="process-links">
                 <a className="text-link" href="build.html">Build A/B and checks</a>
+                <a className="text-link" href="improve.html">Improve and peer retest</a>
                 <a className="text-link" href="plan.html#peer-feedback">Plan and feedback record</a>
                 <a className="text-link" href="career-research.html#peer-review">Public review issues</a>
                 <a className="text-link" href="https://github.com/DecearingApple/is117-portfolio-research">Portfolio source repository</a>
