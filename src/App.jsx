@@ -10,11 +10,11 @@ const projects = [
     audience:
       "A shopper looking at a plain T-shirt and wanting to select a size before adding it to a demo bag.",
     contribution:
-      "I chose the outdoor-summer audience, brand direction, and size-selection experience; AI helped implement the product page and demo bag. The main site is a classroom demo with no checkout or backend.",
+      "I chose the outdoor-summer audience and brand direction, requested the retail-inspired look, and decided how the size and price information should be presented. The main site is a classroom demo with no checkout or backend.",
     decision:
       "I compared an outdoor-story-first presentation with a product-details-first version. The separate preview tests clearer price and size information while keeping the MASSIV colors; the final version is not yet selected.",
     ai:
-      "AI helped implement the layouts, demo checkout, and browser checks. The research record separates retailer observations from fictional product details and untested shopper assumptions.",
+      "AI implemented the product-page markup and styling, size selector and demo bag, and the separate preview's fictional checkout, local storage, and browser tests. I chose the direction and reviewed the suggestions; retailer observations are distinguished from fictional product details.",
     checks: [
       "Choosing a size adds the selected size to the demo bag.",
       "Submitting without a size shows an accessible validation message.",
@@ -38,7 +38,7 @@ const projects = [
     contribution:
       "I planned and implemented Version B's filter-first interaction, including multi-select dietary and macro filters, the ingredient dialog, and the five-meal progress and pricing summary. The site is shared team work.",
     decision:
-      "I compared Version A's curated plan-first flow with Version B's filter-first menu. Version B offers more control and ingredient visibility, while Version A is more guided. I contributed to Version B; there has not been a controlled same-task comparison, so I do not claim it performs better.",
+      "Version A asks shoppers to choose a five-meal plan and dietary lane before selecting qualifying meals. Version B starts with the menu: shoppers combine filters, inspect ingredients, and choose five meals. I contributed to B, not the whole team project; neither version has been shown to perform better in a controlled comparison.",
     ai:
       "AI helped structure research and compare the approaches. I checked cited observations against original sources and treated persona details, nutrition, prices, discounts, and cutoff values as hypotheses or demo data. Suggestions were reviewed with my teammate.",
     checks: [
@@ -47,6 +47,7 @@ const projects = [
       "A nickname containing markup rendered as text. These were prototype checks, not a user study or real-device test.",
     ],
     demo: "https://nsmadda11-alt.github.io/group-business---meal-prep/",
+    alternative: "https://nsmadda11-alt.github.io/group-business---meal-prep/version-a.html",
     version: "https://nsmadda11-alt.github.io/group-business---meal-prep/version-b.html",
     source: "https://github.com/nsmadda11-alt/group-business---meal-prep",
     notes: "weekly-meal-prep.html",
@@ -91,6 +92,7 @@ function ProjectCard({ project }) {
         {project.pending && <p className="status-note">{project.pending}</p>}
         <div className="project-links">
           <a href={project.demo}>Live project</a>
+          {project.alternative && <a href={project.alternative}>Version A</a>}
           {project.version && <a href={project.version}>{project.versionLabel || "My Version B"}</a>}
           <a href={project.source}>GitHub source</a>
           {project.notes && <a href={project.notes}>Project process notes</a>}
@@ -227,16 +229,15 @@ export default function App({ layout = "project-first" }) {
             </div>
             <div className="process-copy">
               <p className="feedback-summary">
-                Peer feedback: make my individual contribution visible,
-                understandable, and verifiable, with the explanation, live
-                demo, and source connected for a mobile reader.
+                A classmate preferred the résumé-first layout and asked for
+                clearer explanations of AI’s role in MASSIV and the differences
+                between the meal-prep versions.
               </p>
               <p>
-                I revised Story 3 in the plan to test that path at phone width
-                instead of judging the page by appearance alone. A walkthrough
-                of this built portfolio and its retest have not happened yet;
-                I will add the peer’s task result and any next change here
-                rather than claiming an unperformed test.
+                I clarified both stories and chose the résumé-first version.
+                The classmate found the projects and résumé and opened GitHub,
+                but could not view the full LinkedIn profile. A retest of the
+                revised explanations and remaining links is still needed.
               </p>
               <div className="process-links">
                 <a className="text-link" href="build.html">Build A/B and checks</a>
