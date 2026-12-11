@@ -8,6 +8,8 @@ in Canvas.
 - [Résumé-first layout comparison](https://decearingapple.github.io/is117-portfolio-research/resume-first.html)
 - [Career research notes](https://decearingapple.github.io/is117-portfolio-research/career-research.html)
 - [Portfolio plan and peer feedback](https://decearingapple.github.io/is117-portfolio-research/plan.html)
+- [Build A/B and checks](https://decearingapple.github.io/is117-portfolio-research/build.html)
+- [Résumé draft](https://decearingapple.github.io/is117-portfolio-research/resume.html)
 - [Group project process notes](https://decearingapple.github.io/is117-portfolio-research/weekly-meal-prep.html)
 - [Portfolio source repository](https://github.com/DecearingApple/is117-portfolio-research)
 

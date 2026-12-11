@@ -13,6 +13,8 @@ export default defineConfig({
         resumeFirst: resolve(root, "resume-first.html"),
         research: resolve(root, "career-research.html"),
         plan: resolve(root, "plan.html"),
+        build: resolve(root, "build.html"),
+        resume: resolve(root, "resume.html"),
         mealPrepArticle: resolve(root, "weekly-meal-prep.html"),
       },
     },

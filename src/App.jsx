@@ -10,20 +10,22 @@ const projects = [
     audience:
       "A shopper looking at a plain T-shirt and wanting to select a size before adding it to a demo bag.",
     contribution:
-      "Built the product page, visible size choices, validation, and demo-bag interaction. The project is a classroom demo: it has no checkout or backend.",
+      "I chose the outdoor-summer audience, brand direction, and size-selection experience; AI helped implement the product page and demo bag. The main site is a classroom demo with no checkout or backend.",
     decision:
-      "I compared the original high-contrast, poster-like treatment with a calmer product-first layout. I chose the calmer direction so the shirt, size choices, and main action are easier to scan. The refreshed styling is still in progress; the live demo shows the earlier design.",
+      "I compared an outdoor-story-first presentation with a product-details-first version. The separate preview tests clearer price and size information while keeping the MASSIV colors; the final version is not yet selected.",
     ai:
-      "AI helped translate my visual direction into scoped CSS. I checked the result at phone and desktop widths and reran the project's browser tests, formatting, and linters.",
+      "AI helped implement the layouts, demo checkout, and browser checks. The research record separates retailer observations from fictional product details and untested shopper assumptions.",
     checks: [
       "Choosing a size adds the selected size to the demo bag.",
       "Submitting without a size shows an accessible validation message.",
-      "The updated layout stacks on a 390-pixel phone and uses two columns on desktop.",
+      "The separate preview offers fake checkout and browser-local order history; peer testing remains pending.",
     ],
     demo: "https://decearingapple.github.io/is117-brand-studio-project/",
+    version: "https://decearingapple.github.io/is117-brand-studio-project/store-001-review/?version=summer",
+    versionLabel: "Store preview",
     source: "https://github.com/DecearingApple/is117-brand-studio-project",
     pending:
-      "The visual refresh is local and is not yet reflected in the live demo.",
+      "The preview checkout is fictional, and the final A/B choice and peer retest are pending.",
   },
   {
     number: "02",
@@ -89,7 +91,7 @@ function ProjectCard({ project }) {
         {project.pending && <p className="status-note">{project.pending}</p>}
         <div className="project-links">
           <a href={project.demo}>Live project</a>
-          {project.version && <a href={project.version}>My Version B</a>}
+          {project.version && <a href={project.version}>{project.versionLabel || "My Version B"}</a>}
           <a href={project.source}>GitHub source</a>
           {project.notes && <a href={project.notes}>Project process notes</a>}
         </div>
@@ -106,11 +108,11 @@ function MaterialsSection() {
         <h2 id="materials-title">Profiles and résumé</h2>
       </div>
       <div className="material-links">
+        <a href="resume.html">Résumé draft <span aria-hidden="true">↗</span></a>
         <a href="https://github.com/DecearingApple">GitHub profile <span aria-hidden="true">↗</span></a>
         <a href="https://www.linkedin.com/in/sebastian-hernandez-737510440/">LinkedIn profile <span aria-hidden="true">↗</span></a>
         <p className="status-note">
-          Résumé: in progress; I’ll add the readable document after it is
-          provided and checked.
+          Résumé is a draft and will be updated as my experience grows.
         </p>
       </div>
     </section>
@@ -124,7 +126,7 @@ export default function App({ layout = "project-first" }) {
     <>
       <a className="skip-link" href="#main">Skip to content</a>
       <header className="site-header">
-        <a className="wordmark" href="#top" aria-label="Sebastian Hernandez home">
+        <a className="wordmark" href="#top">
           <span aria-hidden="true">SH</span>
           <span>Sebastian Hernandez</span>
         </a>
@@ -237,6 +239,7 @@ export default function App({ layout = "project-first" }) {
                 rather than claiming an unperformed test.
               </p>
               <div className="process-links">
+                <a className="text-link" href="build.html">Build A/B and checks</a>
                 <a className="text-link" href="plan.html#peer-feedback">Plan and feedback record</a>
                 <a className="text-link" href="career-research.html#peer-review">Public review issues</a>
                 <a className="text-link" href="https://github.com/DecearingApple/is117-portfolio-research">Portfolio source repository</a>

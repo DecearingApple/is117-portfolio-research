@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio Build A/B — Sebastian Hernandez</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body class="process-page">
+    <header class="process-header">
+      <a class="wordmark" href="index.html">Sebastian Hernandez</a>
+      <nav aria-label="Process navigation">
+        <a href="index.html">Portfolio</a>
+        <a href="plan.html">Plan</a>
+        <a href="build.html" aria-current="page">Build A/B</a>
+      </nav>
+    </header>
+    <main class="process-document">
+      <p class="eyebrow">Build / portfolio</p>
+      <h1>Build A/B</h1>
+      <p class="lede">
+        Two portfolio layouts share the same project stories and professional
+        materials. The order changes, not the underlying content.
+      </p>
+      <section>
+        <h2>Versions and choice</h2>
+        <ul>
+          <li><a href="index.html">Version A: project-first</a> leads with the case studies.</li>
+          <li><a href="resume-first.html">Version B: résumé-first</a> brings the résumé and profiles before the projects.</li>
+        </ul>
+        <p>
+          My planned choice is project-first: it lets an internship reader see
+          project evidence before a list of credentials. This is a preference,
+          not a finding from a completed peer comparison; I will revisit it after
+          the same uncoached task in both versions.
+        </p>
+      </section>
+      <section>
+        <h2>Content and setup</h2>
+        <p>
+          Each version contains the MASSIV and group meal-prep case studies,
+          individual contributions, AI assistance, live project and code links,
+          and my <a href="resume.html">résumé draft</a>,
+          <a href="https://github.com/DecearingApple">GitHub</a>, and
+          <a href="https://www.linkedin.com/in/sebastian-hernandez-737510440/">LinkedIn</a>.
+          The group project and store preview are labeled as works in progress.
+        </p>
+        <p>
+          The <a href="https://github.com/DecearingApple/is117-portfolio-research">portfolio repository</a>
+          includes setup instructions: run <code>npm ci</code>,
+          <code>npm run dev</code>, and <code>npm run build</code>.
+          React renders the same project cards and materials in both layouts.
+        </p>
+      </section>
+      <section>
+        <h2>Checks</h2>
+        <p>
+          On December 11, 2026, the production build passed. Automated browser
+          checks ran the same assertions on both layouts at 375 and 1280 CSS
+          pixels: both project stories and contribution labels appeared, the
+          project, profile, and résumé links were present, images loaded, layout
+          order matched the version, and there was no horizontal overflow. The
+          first keyboard Tab showed a visible skip link; automated accessibility
+          scans reported no violations. These checks do not replace a full
+          keyboard review, real-device test, or peer walkthrough.
+        </p>
+        <p>
+          The public project sites and GitHub repositories returned HTTP 200
+          when checked. LinkedIn returned HTTP 999 to the automated request, so
+          its profile could not be verified that way and still needs a manual
+          check.
+        </p>
+      </section>
+      <section>
+        <h2>Peer walkthrough</h2>
+        <p>
+          The plan-stage peer feedback led me to make my contribution and
+          source links easy to verify. The uncoached walkthrough of both built
+          layouts is still pending. I will ask a classmate to find both projects,
+          explain my contributions, find the résumé, and open the profiles and
+          code in each layout, then record what happened and their comparison.
+          A request has been prepared; no peer result or retest is claimed yet.
+          If waiting on the reviewer, record the request and contact the
+          instructor as directed by the assignment.
+        </p>
+      </section>
+      <section>
+        <h2>Privacy</h2>
+        <p>
+          The public résumé uses LinkedIn and GitHub for contact. My full career
+          reflection and personal eligibility details stay private in Canvas.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
